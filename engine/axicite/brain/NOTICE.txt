@@ -1,0 +1,2 @@
+All or portions of this licensed product (such portions are the "Software") have been obtained under license from The General Hospital Corporation "MGH" and are subject to the FreeSurfer Software License: https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense
+surface.json is a modified version of the fsaverage5 pial surface: rescaled, rounded to 16-bit positions and repacked. It is an average brain used here as a drawing. It is not for clinical use.

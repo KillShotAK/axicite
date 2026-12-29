@@ -1,0 +1,393 @@
+@font-face {
+  font-family: "Quote";
+  src: url(serif.woff2) format("woff2");
+  font-display: swap;
+}
+:root {
+  --ink: #1a1a1a;
+  --ink-2: #4d4d4d;
+  --ink-3: #6b6b6b;
+  --rule: #dedede;
+  --paper: #fff;
+  --mine: #2f5d4e;
+  --axicite: #8a5a2b;
+  --bad: #9b2c2c;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Quote", Georgia, serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #ececec;
+    --ink-2: #bdbdbd;
+    --ink-3: #9c9c9c;
+    --rule: #3a3a3a;
+    --paper: #141414;
+    --mine: #8cc3ae;
+    --axicite: #d2a26e;
+    --bad: #e58f8f;
+  }
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.5 var(--sans);
+}
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 24px 0;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 20px;
+  text-decoration: none;
+}
+.brand img {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  font-size: 15px;
+}
+nav a {
+  padding: 8px 0;
+  text-decoration: none;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+h1,
+h2 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h1 {
+  max-width: 14em;
+  font-size: clamp(38px, 5.6vw, 68px);
+  line-height: 1.06;
+}
+h2 {
+  font-size: clamp(27px, 3.2vw, 38px);
+  line-height: 1.15;
+}
+section {
+  padding-top: 88px;
+}
+.hero {
+  padding: 56px 0 64px;
+}
+.hero > .lead {
+  max-width: 35em;
+  margin: 24px 0 32px;
+  color: var(--ink-2);
+  font-size: 20px;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+}
+.button.main {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.note {
+  margin-top: 14px;
+  color: var(--ink-3);
+  font-size: 14px;
+}
+
+/* A sentence, the verdict, and the quote behind it */
+.trace {
+  display: grid;
+  grid-template-columns: 1fr 150px 1.25fr;
+  align-items: center;
+  padding: 48px 0;
+  border-block: 1px solid var(--rule);
+}
+.trace svg {
+  display: block;
+  width: 100%;
+  height: 150px;
+}
+.trace .wire {
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 1.5;
+}
+.trace .from-you {
+  fill: var(--ink);
+}
+.trace .from-paper {
+  fill: var(--mine);
+}
+.said {
+  font-size: 22px;
+  line-height: 1.4;
+}
+.said mark {
+  border-bottom: 2px solid var(--ink);
+  background: none;
+  color: inherit;
+}
+.label,
+.source {
+  margin-top: 12px;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+blockquote {
+  font: 23px/1.42 var(--serif);
+}
+.source b {
+  margin-right: 8px;
+  color: var(--mine);
+  font-weight: 600;
+}
+.verdict {
+  margin-left: 12px;
+  color: var(--bad);
+  font-weight: 600;
+}
+
+/* Four parts, one picture at a time */
+.walk {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  align-items: start;
+  gap: 56px;
+  margin-top: 36px;
+}
+.tabs button {
+  all: unset;
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  padding: 18px 0;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-3);
+  cursor: pointer;
+}
+.tabs button:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+.tabs button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.tabs button:hover,
+.tabs button[aria-selected="true"] {
+  color: var(--ink);
+}
+.tabs strong {
+  display: block;
+  font-weight: 600;
+  font-size: 19px;
+}
+.tabs span {
+  display: none;
+  margin-top: 6px;
+  color: var(--ink-2);
+  font-size: 16px;
+}
+.tabs button[aria-selected="true"] span {
+  display: block;
+}
+.shot {
+  overflow: hidden;
+  aspect-ratio: 900 / 562;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+.shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+.two img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.two p {
+  max-width: 30em;
+  margin-top: 16px;
+  color: var(--ink-2);
+}
+table {
+  width: 100%;
+  margin-top: 28px;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 14px 24px 14px 0;
+  border-top: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+tr:last-child > * {
+  border-bottom: 1px solid var(--rule);
+}
+th {
+  width: 34%;
+  font-weight: 600;
+}
+td {
+  color: var(--ink-2);
+}
+.limits {
+  max-width: 42em;
+  margin-top: 20px;
+  padding-left: 20px;
+  color: var(--ink-2);
+}
+.limits li {
+  margin: 8px 0;
+}
+.end {
+  padding: 96px 0 72px;
+}
+.end p {
+  max-width: 36em;
+  margin: 14px 0 28px;
+  color: var(--ink-2);
+}
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding: 24px 0 40px;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-3);
+  font-size: 14px;
+}
+
+/* The privacy policy */
+.text {
+  max-width: 720px;
+  padding: 32px 0 72px;
+}
+.text h1 {
+  font-size: clamp(32px, 4.4vw, 46px);
+}
+.text h2 {
+  margin-top: 48px;
+  font-size: 24px;
+}
+.text p,
+.text ul {
+  margin-top: 14px;
+}
+.text ul {
+  padding-left: 20px;
+}
+.text li {
+  margin: 6px 0;
+}
+.text th {
+  width: 30%;
+}
+
+@media (max-width: 860px) {
+  .wrap {
+    padding: 0 20px;
+  }
+  .trace {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 32px 0;
+  }
+  .trace svg {
+    display: none;
+  }
+  .walk,
+  .two {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  section {
+    padding-top: 64px;
+  }
+  .hero {
+    padding: 32px 0 48px;
+  }
+  .shot {
+    aspect-ratio: 4 / 5;
+    max-width: 480px;
+  }
+}
+@media (max-width: 600px) {
+  tr,
+  th,
+  .text th,
+  td {
+    display: block;
+    width: auto;
+  }
+  th {
+    padding-bottom: 0;
+  }
+  td {
+    border-top: 0;
+    padding-top: 4px;
+  }
+  tr:last-child th {
+    border-bottom: 0;
+  }
+  footer a,
+  nav a {
+    padding: 10px 0;
+  }
+}

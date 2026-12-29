@@ -1,0 +1,9 @@
+{
+  "id": "axicite",
+  "name": "Axicite",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "Find, question and cite what you read in your papers and notes. Axicite keeps its own linked wiki in one folder and never changes your files.",
+  "author": "Ayush Kumar",
+  "isDesktopOnly": true
+}

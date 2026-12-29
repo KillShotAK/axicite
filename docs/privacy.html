@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Axicite: privacy policy</title>
+<meta name="description" content="What Axicite keeps on your computer, what leaves it, who gets it, and how you delete it.">
+<link rel="icon" href="site/icon.svg">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="./"><picture><source srcset="site/logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="site/logo.svg" alt=""></picture>Axicite</a>
+<nav><a href="./">Back to the start page</a></nav>
+</header>
+<main class="text">
+<h1>Privacy policy</h1>
+<p>For the three parts of Axicite: the program for Windows, the plugin for Obsidian and the browser extension “Axicite for Overleaf”. Valid from 28 December 2026.</p>
+
+<h2>In short</h2>
+<p>Axicite runs on your computer. There is no account and no server of ours. The maker of Axicite gets none of your data: no texts, no numbers about how you use it, no error reports. Text of yours leaves your computer only for the services below, and each of them asks you first.</p>
+
+<h2>What leaves your computer, and who gets it</h2>
+<table>
+<tr><th scope="row">The AI model you chose: Gemini by Google, or Claude by Anthropic</th><td>Your questions, the sentences you check, and the passages from your papers and notes that fit them. To write the wiki, up to 14 passages of each new paper and note, every night. If you agree to that as well, the sentences you cited. Your key goes along, because the service has to know who asks. A short note can go as a whole. Of a longer file it is at most 14 passages for the wiki. If you choose another model later, the first one gets nothing any more. With a model on your own computer (Ollama) nothing is sent.</td></tr>
+<tr><th scope="row">OpenAlex, a catalogue of research</th><td>The names of authors and the words you follow or look up, identifiers of papers, and the titles in your Google Scholar alerts. Only if you switch on new papers. Never text from your files.</td></tr>
+<tr><th scope="row">Crossref, the register of papers</th><td>The DOIs of the papers you cite, once a week. Only if you switch on the look for retractions.</td></tr>
+<tr><th scope="row">Gmail</th><td>Axicite can read Google Scholar’s alerts from a mailbox you made only for them. It signs in with the address and the app password you gave, reads the alerts and changes nothing. Only if you connect one.</td></tr>
+<tr><th scope="row">Hugging Face</th><td>If you build Axicite yourself, it downloads its search model from there at the first start. Nothing of yours is sent. The version from the Microsoft Store has the model inside.</td></tr>
+</table>
+<p>What these services do with what they get is in their own policies: <a href="https://aistudio.google.com/docs/terms">Gemini API</a>, <a href="https://www.anthropic.com/legal/commercial-terms">Anthropic</a>, <a href="https://openalex.org/privacy">OpenAlex</a>, <a href="https://www.crossref.org/operations-and-sustainability/privacy/">Crossref</a>. On Gemini’s free tier Google may use the text to improve its products, and people there may read it. Leave out folders with confidential text, or use a model on your own computer.</p>
+
+<h2>The browser extension</h2>
+<ul>
+<li>In Overleaf it reads the text you select, or the sentence around a citation you click, with the heading above it, the citations beside it and the name of the document, and what you type into its box. It does so when you call it, not while you type.</li>
+<li>On an author’s page in Google Scholar it reads the title of the page, and only when you choose “Follow in Axicite”.</li>
+<li>It gives this to Axicite on your own computer and to nobody else. If you then ask for a claim check, Axicite sends the sentence to the AI model you chose, as described above.</li>
+<li>In the browser it keeps two things: the code that connects it to Axicite, and a note that it has shown you its shortcut once.</li>
+</ul>
+<p>The use of information received by the extension follows the Chrome Web Store User Data Policy, including the Limited Use requirements. It isn’t sold, isn’t used for advertising or credit decisions, and isn’t used for anything but finding, citing and checking your sources.</p>
+
+<h2>What stays on your computer</h2>
+<ul>
+<li>In your vault, in the folder <code>Axicite</code>: the wiki, a search index with the text of your papers and notes, your questions with their answers, the sentences you cited with their quotes, your settings, and the last 14 copies of the wiki.</li>
+<li>In Windows’ password store: the key for the AI model and the app password of the mailbox.</li>
+<li>In Axicite’s own data folder: which vaults you use, and a log of technical errors without any text of yours.</li>
+</ul>
+<p>If you sync your vault with another service, the folder <code>Axicite</code> goes along with it.</p>
+
+<h2>How to delete it</h2>
+<ul>
+<li>One citation, or all: Axicite settings, “Delete all”. You can also stop keeping them. The copies in your vault still hold them until 14 newer ones exist.</li>
+<li>The keys and the password: Axicite settings, “Delete the keys”. Do this before you uninstall, because Windows leaves them there.</li>
+<li>Everything else: delete the folder <code>Axicite</code> in your vault, uninstall the program, and remove the plugin and the extension.</li>
+<li>What Google or Anthropic got: ask them, or delete it in your account there. We can’t reach it.</li>
+</ul>
+
+<h2>Reports</h2>
+<p>“Report this text” opens a page on GitHub that everybody can read. Axicite sends nothing with it. What you write there is up to you, and GitHub’s own policy applies.</p>
+
+<h2>Children</h2>
+<p>Axicite is made for people who write academic texts. It isn’t meant for children, and the AI services have their own age limits.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the date at the top changes, and the old versions stay readable in the history of the <a href="https://github.com/KillShotAK/axicite">public page</a>. A question that everybody may read goes to <a href="https://github.com/KillShotAK/axicite/issues">the issues there</a>. The maker is named in the <a href="https://github.com/KillShotAK/axicite/blob/main/LICENSE">licence</a>.</p>
+</main>
+<footer><a href="./">Axicite</a><span>Axicite isn’t affiliated with Obsidian, Overleaf, Google or Anthropic.</span></footer>
+</div>
+</body>
+</html>

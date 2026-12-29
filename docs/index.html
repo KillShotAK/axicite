@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Axicite: know where every sentence in your paper comes from</title>
+<meta name="description" content="Axicite reads the papers and notes you keep in Obsidian, finds the passage behind a sentence, and cites it in Overleaf. Free, for Windows.">
+<link rel="icon" href="site/icon.svg">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="./"><picture><source srcset="site/logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="site/logo.svg" alt=""></picture>Axicite</a>
+<nav aria-label="On this page"><a href="#how">How it works</a><a href="#data">Your data</a><a href="#limits">Limits</a><a href="https://github.com/KillShotAK/axicite/issues">Help</a></nav>
+</header>
+<main>
+<div class="hero">
+<h1>Know where every sentence in your paper comes from</h1>
+<p class="lead">Axicite reads the papers and notes you keep in Obsidian. While you write in Overleaf, it finds the passage behind a sentence, puts in the citation, and tells you when your own sources disagree.</p>
+<div class="buttons"><a class="button main" href="https://github.com/KillShotAK/axicite#start-here">Install Axicite</a><a class="button" href="#how">See how it works</a></div>
+<p class="note">For Windows. Free.</p>
+</div>
+<div class="trace">
+<div><p class="said"><mark>AI tools make experienced software developers faster.</mark></p><p class="label">A sentence in your draft</p></div>
+<svg viewBox="0 0 150 150" aria-hidden="true"><path class="wire" d="M12 62C60 62 80 96 132 96"/><circle class="from-you" cx="12" cy="62" r="7"/><circle class="from-paper" cx="134" cy="96" r="7"/></svg>
+<div><blockquote>“Surprisingly, we find that allowing AI actually increases completion time by 19%—AI tooling slowed developers down.”</blockquote><p class="source"><b>Your notes</b>Becker et al. 2025, p. 1<span class="verdict">Against it</span></p></div>
+</div>
+
+<section id="how">
+<h2>From reading to the finished sentence</h2>
+<div class="walk">
+<div class="tabs" role="tablist" aria-label="How Axicite works" aria-orientation="vertical">
+<button role="tab" id="t0" aria-controls="shot" aria-selected="true" data-name="panel" data-alt="A question in Obsidian, answered from the user’s papers, with the quoted sentence marked in the PDF"><strong>Read in Obsidian</strong><span>Keep your PDFs and notes where they are. Ask a question, and the answer leads to the pages it comes from.</span></button>
+<button role="tab" id="t1" aria-controls="shot" aria-selected="false" tabindex="-1" data-name="home" data-alt="The start page with what Axicite read last and what it found"><strong>Let it work at night</strong><span>Axicite links what is new to what you had and writes a short digest. It has its own folder and never changes a file of yours.</span></button>
+<button role="tab" id="t2" aria-controls="shot" aria-selected="false" tabindex="-1" data-name="cite" data-alt="The Axicite box in an editor, with quotes from the user’s papers and a button that puts in the citation"><strong>Cite in Overleaf</strong><span>Select a sentence and press Ctrl+Shift+K. Your sources stand on the left, word for word. One key puts in the citation.</span></button>
+<button role="tab" id="t3" aria-controls="shot" aria-selected="false" tabindex="-1" data-name="check" data-alt="A claim check that says Weak, with a quote from the user’s papers and what each model says"><strong>Check what you claim</strong><span>Up to three AI models compare your sentence with your papers and vote. You see the quotes for it and against it, and decide.</span></button>
+</div>
+<div class="shot" id="shot" role="tabpanel" aria-labelledby="t0"><picture id="picture"><source srcset="site/panel-tall-dark.png" media="(max-width: 860px) and (prefers-color-scheme: dark)" data-kind="tall-dark"><source srcset="site/panel-tall.png" media="(max-width: 860px)" data-kind="tall"><source srcset="site/panel-wide-dark.png" media="(prefers-color-scheme: dark)" data-kind="wide-dark"><img src="site/panel-wide.png" width="900" height="562" data-kind="wide" alt="A question in Obsidian, answered from the user’s papers, with the quoted sentence marked in the PDF"></picture></div>
+</div>
+</section>
+
+<section class="two"><div><h2>All your reading, in one picture</h2><p>Each green dot is a passage you have read. Each brown one is a page Axicite wrote from it. Click a dot to read it, or drag it to see what it is connected to.</p></div><picture><source srcset="site/brain-dark.png" media="(prefers-color-scheme: dark)"><img src="site/brain.png" width="900" height="760" loading="lazy" alt="A brain drawn from green passages and brown wiki pages, joined by lines"></picture></section>
+
+<section id="data">
+<h2>What leaves your computer</h2>
+<table>
+<tr><th scope="row">Searching and citing</th><td>Nothing. Both run on your computer.</td></tr>
+<tr><th scope="row">Questions, claim checks and the wiki</th><td>The passages they need go to the AI model you chose, Gemini or Claude, after you agreed. With a model on your own computer, nothing leaves.</td></tr>
+<tr><th scope="row">New papers and retractions</th><td>If you switch them on: the names and words you follow go to OpenAlex, and the DOIs of papers you cite go to Crossref.</td></tr>
+<tr><th scope="row">Your papers and notes</th><td>Never moved, renamed or changed. Axicite writes in one folder of its own.</td></tr>
+<tr><th scope="row">An account</th><td>There is none, and nothing counts what you do. The details are in the <a href="privacy.html">privacy policy</a>.</td></tr>
+</table>
+</section>
+
+<section id="limits">
+<h2>What it can’t do</h2>
+<ul class="limits">
+<li>It runs on Windows only.</li>
+<li>It can’t read a scanned PDF without text.</li>
+<li>Answers, verdicts and the wiki are written by an AI, and it can be wrong. That is why the quotes stand below them. You can report a text that is wrong.</li>
+</ul>
+</section>
+
+<div class="end" id="install"><h2>Start with one paper</h2><p>Add a PDF you know well, and ask it something you can check.</p><div class="buttons"><a class="button main" href="https://github.com/KillShotAK/axicite#start-here">Install Axicite</a></div></div>
+</main>
+<footer><a href="privacy.html">Privacy policy</a><a href="https://github.com/KillShotAK/axicite/issues">Help and reports</a><span>Axicite isn’t affiliated with Obsidian, Overleaf, Google or Anthropic.</span><span>The pictures show papers under the licence CC BY 4.0. They are <a href="https://github.com/KillShotAK/axicite/blob/main/NOTICES.md#papers-in-the-pictures">listed here</a>.</span></footer>
+</div>
+<script src="site/page.js"></script>
+</body>
+</html>
