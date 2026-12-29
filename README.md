@@ -11,7 +11,7 @@ Axicite finds what you read weeks ago, answers questions from your own papers, a
 You need Windows and [Obsidian](https://obsidian.md) 1.8.7 or later, both on your own computer. Axicite is free.
 
 1. **The program.** Install Axicite from the Microsoft Store. The link will stand here as soon as the Store has accepted it. An icon appears beside the clock.
-2. **The plugin.** In Obsidian open Settings, then Community plugins, and turn them on. Press the folder icon next to "Installed plugins". Unpack [axicite-plugin.zip](https://github.com/KillShotAK/axicite/releases/latest/download/axicite-plugin.zip) and move the folder `axicite` from it into the folder that opened. Press the round arrow, then the switch at Axicite.
+2. **The plugin.** In Obsidian open Settings, then Community plugins, and turn them on. Press `Browse`, search for Axicite, then press `Install` and `Enable`. Or press `Add to Obsidian` on [its page](https://community.obsidian.md/plugins/axicite). The plugin does nothing without the program.
 3. **Follow the panel on the right.** It helps you choose folders and an AI model: Gemini (free to start), Claude, or one on your own computer with Ollama. When you press `Use this vault`, a window of Axicite names the folder and asks once. You can go on without a model: finding and citing still work.
 4. **Try the six first steps on Home**, with a paper of your own or with the small sample. A step is ticked when it has really happened.
 5. **Only for Overleaf:** add the extension "Axicite for Overleaf" to Edge or Chrome. The link will stand here too. It opens a page that says what it handles. Press `Agree and connect`, compare the number with the one in the window of Axicite, and press `Connect` there too.
